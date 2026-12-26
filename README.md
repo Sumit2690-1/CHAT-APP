@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # XeroxChat - Production-Grade Real-Time Chat Application
 
 A production-ready real-time chat application built with **Node.js, Express.js, Socket.IO, and TypeScript**. Designed for **long-term maintainability, scalability, and enterprise-grade quality**.
@@ -689,3 +690,6 @@ ISC - See LICENSE file for details
 <p align="center">
   Built with ❤️ using TypeScript, Express.js, and Socket.IO
 </p>
+=======
+# CHAT-APP
+>>>>>>> 0fcd6ff80360db745cb4fdbc0b71a0b51f1d8003
